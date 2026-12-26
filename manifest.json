@@ -1,0 +1,27 @@
+{
+  "name": "コンダンカイ｜学級懇談会の進行表と話題",
+  "short_name": "コンダンカイ",
+  "description": "会：日付・時刻（はじまり〜おわり）・場所・学年・時期（1学期・夏前・2学期・3学期）・出席予定。進行：項目と分（はじめのあいさつ・担任から学級の様子・保護者の自己紹介・グループトーク・全体で共有・連絡・おわりのあいさつ）、並べかえ・足す。開",
+  "id": "/kondankai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#db2777",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
